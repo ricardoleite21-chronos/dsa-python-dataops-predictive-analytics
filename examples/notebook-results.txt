@@ -1,0 +1,6 @@
+01-python-numpy-pandas OK
+02-eda-sql OK
+03-estatistica OK
+04-machine-learning OK
+05-series-temporais OK
+06-reinforcement-learning OK

@@ -1,0 +1,38 @@
+test_load_and_filters (test_app.TestApp.test_load_and_filters) ... 2026-12-17 10:52:06.073 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_cert (test_dataops.TestArtifacts.test_cert) ... ok
+test_forecast_holdout (test_dataops.TestArtifacts.test_forecast_holdout) ... ok
+test_hash (test_dataops.TestArtifacts.test_hash) ... ok
+test_ols_intervals (test_dataops.TestArtifacts.test_ols_intervals) ... ok
+test_prediction_ids_disjoint (test_dataops.TestArtifacts.test_prediction_ids_disjoint) ... ok
+test_prediction_reproduction (test_dataops.TestArtifacts.test_prediction_reproduction) ... ok
+test_priority_policy (test_dataops.TestArtifacts.test_priority_policy) ... ok
+test_probabilities (test_dataops.TestArtifacts.test_probabilities) ... ok
+test_real_data (test_dataops.TestArtifacts.test_real_data) ... ok
+test_rl_artifact (test_dataops.TestArtifacts.test_rl_artifact) ... ok
+test_selected_by_validation (test_dataops.TestArtifacts.test_selected_by_validation) ... ok
+test_split_count (test_dataops.TestArtifacts.test_split_count) ... ok
+test_sql_reconciliation (test_dataops.TestArtifacts.test_sql_reconciliation) ... ok
+test_threshold_locked (test_dataops.TestArtifacts.test_threshold_locked) ... ok
+test_bad_id (test_dataops.TestDataset.test_bad_id) ... ok
+test_count (test_dataops.TestDataset.test_count) ... ok
+test_days_guard (test_dataops.TestDataset.test_days_guard) ... ok
+test_deterministic (test_dataops.TestDataset.test_deterministic) ... ok
+test_no_outcome_features (test_dataops.TestDataset.test_no_outcome_features) ... ok
+test_nonfinite (test_dataops.TestDataset.test_nonfinite) ... ok
+test_null (test_dataops.TestDataset.test_null) ... ok
+test_split_reconciliation (test_dataops.TestDataset.test_split_reconciliation) ... ok
+test_temporal_order (test_dataops.TestDataset.test_temporal_order) ... ok
+test_validate (test_dataops.TestDataset.test_validate) ... ok
+test_wrong_label (test_dataops.TestDataset.test_wrong_label) ... ok
+test_classification_perfect (test_dataops.TestMetrics.test_classification_perfect) ... ok
+test_forecast_errors (test_dataops.TestMetrics.test_forecast_errors) ... ok
+test_rl_deterministic (test_dataops.TestMetrics.test_rl_deterministic) ... ok
+test_rl_eval_rate (test_dataops.TestMetrics.test_rl_eval_rate) ... ok
+test_rl_transition (test_dataops.TestMetrics.test_rl_transition) ... ok
+test_threshold_range (test_dataops.TestMetrics.test_threshold_range) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 1.536s
+
+OK

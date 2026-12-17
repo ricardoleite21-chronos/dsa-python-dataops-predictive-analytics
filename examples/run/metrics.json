@@ -1,0 +1,328 @@
+{
+  "synthetic": true,
+  "seed": 2023,
+  "days": 365,
+  "python": "3.12.16",
+  "dataset_sha256": "a34b29c3ceba52e9821194898fc54a4097112f088cdacee799b74897675d5d0a",
+  "analysis": {
+    "rows": 6570,
+    "unique_runs": 6570,
+    "missing_cells": 0,
+    "sla_breaches": 4188,
+    "failed": 467,
+    "mean_duration_min": 78.65994672754947,
+    "ols_r_squared": 0.7566693430986445,
+    "sql_queries": 5,
+    "ols_note": "descriptive association, HC3, full synthetic sample; not predictive validation"
+  },
+  "classification": {
+    "selected": "Logistic regression",
+    "selection": "validation average precision",
+    "threshold_selection": "validation F2, fixed grid 0.10–0.90",
+    "features": [
+      "family",
+      "weekday",
+      "month",
+      "planned_hour",
+      "rows_millions",
+      "predecessor_delay_min",
+      "queue_depth",
+      "cluster_load",
+      "sla_min"
+    ],
+    "target": "sla_breach",
+    "splits": {
+      "train": {
+        "rows": 4590,
+        "start": "2023-01-01T01:00:00",
+        "end": "2023-09-12T13:05:00",
+        "prevalence": 0.5989106753812636
+      },
+      "validation": {
+        "rows": 990,
+        "start": "2023-09-13T01:00:00",
+        "end": "2023-11-06T13:05:00",
+        "prevalence": 0.7070707070707071
+      },
+      "test": {
+        "rows": 990,
+        "start": "2023-11-07T01:00:00",
+        "end": "2023-12-31T13:05:00",
+        "prevalence": 0.7464646464646465
+      }
+    },
+    "models": {
+      "Prevalence baseline": {
+        "validation": {
+          "average_precision": 0.7070707070707071,
+          "roc_auc": 0.5,
+          "brier": 0.21882031472829883,
+          "precision": 0.7070707070707071,
+          "recall": 1.0,
+          "f1": 0.8284023668639053,
+          "f2": 0.9234828496042217,
+          "confusion_matrix": [
+            [
+              0,
+              290
+            ],
+            [
+              0,
+              700
+            ]
+          ],
+          "alerts": 990,
+          "threshold": 0.5749999999999998
+        },
+        "test": {
+          "average_precision": 0.7464646464646465,
+          "roc_auc": 0.5,
+          "brier": 0.2110273524255326,
+          "precision": 0.7464646464646465,
+          "recall": 1.0,
+          "f1": 0.8548293811451706,
+          "f2": 0.9363912823112012,
+          "confusion_matrix": [
+            [
+              0,
+              251
+            ],
+            [
+              0,
+              739
+            ]
+          ],
+          "alerts": 990,
+          "threshold": 0.5749999999999998
+        }
+      },
+      "Logistic regression": {
+        "validation": {
+          "average_precision": 0.9369409951371004,
+          "roc_auc": 0.8631083743842364,
+          "brier": 0.1318703433279375,
+          "precision": 0.7491926803013994,
+          "recall": 0.9942857142857143,
+          "f1": 0.85451197053407,
+          "f2": 0.9332260659694288,
+          "confusion_matrix": [
+            [
+              57,
+              233
+            ],
+            [
+              4,
+              696
+            ]
+          ],
+          "alerts": 929,
+          "threshold": 0.19999999999999998
+        },
+        "test": {
+          "average_precision": 0.953805331070116,
+          "roc_auc": 0.8750977146892808,
+          "brier": 0.11936430302366581,
+          "precision": 0.7794273594909862,
+          "recall": 0.9945872801082544,
+          "f1": 0.8739595719381689,
+          "f2": 0.9425493716337523,
+          "confusion_matrix": [
+            [
+              43,
+              208
+            ],
+            [
+              4,
+              735
+            ]
+          ],
+          "alerts": 943,
+          "threshold": 0.19999999999999998
+        }
+      },
+      "Random forest": {
+        "validation": {
+          "average_precision": 0.9294562822822502,
+          "roc_auc": 0.8507142857142858,
+          "brier": 0.144228171241214,
+          "precision": 0.7389006342494715,
+          "recall": 0.9985714285714286,
+          "f1": 0.8493317132442284,
+          "f2": 0.9329951948745329,
+          "confusion_matrix": [
+            [
+              43,
+              247
+            ],
+            [
+              1,
+              699
+            ]
+          ],
+          "alerts": 946,
+          "threshold": 0.29999999999999993
+        },
+        "test": {
+          "average_precision": 0.9383097988310878,
+          "roc_auc": 0.8479101186593275,
+          "brier": 0.1352335628875782,
+          "precision": 0.7786016949152542,
+          "recall": 0.9945872801082544,
+          "f1": 0.8734402852049911,
+          "f2": 0.9423076923076923,
+          "confusion_matrix": [
+            [
+              42,
+              209
+            ],
+            [
+              4,
+              735
+            ]
+          ],
+          "alerts": 944,
+          "threshold": 0.29999999999999993
+        }
+      },
+      "TensorFlow MLP": {
+        "validation": {
+          "average_precision": 0.9365567066880476,
+          "roc_auc": 0.8606305418719213,
+          "brier": 0.1337043195962906,
+          "precision": 0.7449306296691569,
+          "recall": 0.9971428571428571,
+          "f1": 0.8527794746487477,
+          "f2": 0.9339042012309339,
+          "confusion_matrix": [
+            [
+              51,
+              239
+            ],
+            [
+              2,
+              698
+            ]
+          ],
+          "alerts": 937,
+          "threshold": 0.19999999999999998
+        },
+        "test": {
+          "average_precision": 0.9514828292843611,
+          "roc_auc": 0.8700138552690456,
+          "brier": 0.12180810421705246,
+          "precision": 0.7754459601259182,
+          "recall": 1.0,
+          "f1": 0.8735224586288416,
+          "f2": 0.9452545408032745,
+          "confusion_matrix": [
+            [
+              37,
+              214
+            ],
+            [
+              0,
+              739
+            ]
+          ],
+          "alerts": 953,
+          "threshold": 0.19999999999999998
+        }
+      }
+    },
+    "priority_policy": {
+      "policy": "validation 70th percentile (roughly top 30% validation)",
+      "validation": {
+        "average_precision": 0.9369409951371004,
+        "roc_auc": 0.8631083743842364,
+        "brier": 0.1318703433279375,
+        "precision": 0.9663299663299664,
+        "recall": 0.41,
+        "f1": 0.5757271815446339,
+        "f2": 0.463351630610268,
+        "confusion_matrix": [
+          [
+            280,
+            10
+          ],
+          [
+            413,
+            287
+          ]
+        ],
+        "alerts": 297,
+        "threshold": 0.9227080860355928
+      },
+      "test": {
+        "average_precision": 0.953805331070116,
+        "roc_auc": 0.8750977146892808,
+        "brier": 0.11936430302366581,
+        "precision": 0.9808743169398907,
+        "recall": 0.4857916102841678,
+        "f1": 0.6497737556561086,
+        "f2": 0.5403371462974113,
+        "confusion_matrix": [
+          [
+            244,
+            7
+          ],
+          [
+            380,
+            359
+          ]
+        ],
+        "alerts": 366,
+        "threshold": 0.9227080860355928
+      }
+    },
+    "tensorflow_version": "2.21.0"
+  },
+  "forecast": {
+    "horizon_days": 28,
+    "train_end": "2023-12-03",
+    "test_start": "2023-12-04",
+    "test_end": "2023-12-31",
+    "seasonal_naive": {
+      "mae_minutes": 101.90107142857144,
+      "rmse_minutes": 124.87239782788555,
+      "mape_pct": 6.534773731019712
+    },
+    "holt_winters": {
+      "mae_minutes": 88.93043319814703,
+      "rmse_minutes": 101.91397488679809,
+      "mape_pct": 5.717770292774941
+    }
+  },
+  "reinforcement_learning": {
+    "environment": "synthetic MDP, not connected to infrastructure",
+    "training_steps": 16000,
+    "evaluation_episodes": 200,
+    "episode_length": 40,
+    "policies": {
+      "monitor_only": {
+        "mean_episode_reward": -53.1,
+        "std_episode_reward": 13.362260287840527,
+        "breach_rate": 0.331875,
+        "priority_rate": 0.0
+      },
+      "prioritize_all": {
+        "mean_episode_reward": -42.919999999999966,
+        "std_episode_reward": 8.594975276287881,
+        "breach_rate": 0.10575,
+        "priority_rate": 1.0
+      },
+      "risk_based": {
+        "mean_episode_reward": -42.06049999999999,
+        "std_episode_reward": 11.42950632135964,
+        "breach_rate": 0.198,
+        "priority_rate": 0.39925
+      },
+      "q_learning": {
+        "mean_episode_reward": -38.08699999999999,
+        "std_episode_reward": 11.027787901478696,
+        "breach_rate": 0.14875,
+        "priority_rate": 0.5495
+      }
+    }
+  },
+  "elapsed_seconds": 4.787
+}

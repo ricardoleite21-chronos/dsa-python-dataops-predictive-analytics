@@ -1,0 +1,7 @@
+family,runs,breaches,breach_pct,mean_duration_min
+Integracao,1095,788,71.96,101.07
+DW,1095,766,69.95,92.0
+Relacionamento,1095,685,62.56,82.09
+Academico,1095,673,61.46,73.43
+Financeiro,1095,651,59.45,66.01
+Captacao,1095,625,57.08,57.37
