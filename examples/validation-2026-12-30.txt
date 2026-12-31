@@ -1,0 +1,19 @@
+Local validation — 30 December 2026
+Python 3.12.16 / coverage.py 7.18.1 / TensorFlow CPU 2.21.0 / Streamlit 1.68.0
+Command: python -m coverage run --source=dataops,app -m unittest discover -s tests -v
+36 passed in 16.571s, no skips or failures.
+
+Name                  Stmts   Miss  Cover
+-----------------------------------------
+app.py                   78      0   100%
+dataops/__init__.py       1      0   100%
+dataops/__main__.py      30      0   100%
+dataops/analysis.py      19      0   100%
+dataops/classify.py      73      0   100%
+dataops/dataset.py       55      0   100%
+dataops/forecast.py      21      0   100%
+dataops/rl.py            45      0   100%
+-----------------------------------------
+TOTAL                   322      0   100%
+
+Four added regression tests: actual CLI with TensorFlow training (3,240 synthetic runs, alternate seed), SQLite and forecast reconciliation, invalid input guards, missing dashboard output and empty filter handling. Model selection/threshold contracts preserved. Existing 6,570-row evaluation snapshot is unchanged; 100% coverage is not prediction accuracy or operational benefit. Docker, browser visual testing and hosted GitHub Actions not run locally.
