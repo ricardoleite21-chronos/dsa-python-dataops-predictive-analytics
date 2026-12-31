@@ -12,7 +12,9 @@
 [![Statsmodels](https://img.shields.io/badge/Statsmodels-Forecast-2769A7?style=flat-square)](https://www.statsmodels.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](app.py)
 [![Jupyter](https://img.shields.io/badge/Jupyter-6_Notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white)](notebooks/)
-[![Tests](https://img.shields.io/badge/Testes_locais-32%2F32-2EA44F?style=flat-square)](docs/04-avaliacao.md)
+[![Tests](https://img.shields.io/badge/Testes_locais-36%2F36-2EA44F?style=flat-square)](examples/validation-2026-12-30.txt)
+[![Coverage](https://img.shields.io/badge/Cobertura-100%25-2EA44F?style=flat-square)](examples/validation-2026-12-30.txt)
+[![Quality](https://github.com/ricardoleite21-chronos/dsa-python-dataops-predictive-analytics/actions/workflows/quality.yml/badge.svg)](https://github.com/ricardoleite21-chronos/dsa-python-dataops-predictive-analytics/actions/workflows/quality.yml)
 [![DSA](https://img.shields.io/badge/DSA-72h%2Fa_%7C_97%25-2454CF?style=flat-square)](docs/01-certificacao.md)
 [![MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
@@ -150,10 +152,12 @@ Holt-Winters: MAE de 88,93 minutos acumulados, contra 101,90 da referência sema
 - 5 consultas SQL executadas
 - 4 classificadores, incluindo baseline e TensorFlow
 - 2 previsões temporais e 4 políticas de simulação
-- 32/32 testes automatizados, inclusive carregamento e filtros do Streamlit
+- 36/36 testes automatizados, incluindo treinamento real TensorFlow, contrato temporal e filtros do Streamlit
+- 100% de cobertura de instruções Python (322/322, pacote dataops e app.py), não acurácia preditiva
+- GitHub Actions restaurado e limiar de cobertura 100% configurado; execução remota pendente
 - 6 notebooks com células executadas diretamente em Python
 
-[Relatório de qualidade](docs/04-avaliacao.md) · [Métricas JSON](examples/run/metrics.json) · [Testes](examples/test-results.txt) · [Notebooks](examples/notebook-results.txt)
+[Relatório de qualidade](docs/04-avaliacao.md) · [Métricas JSON](examples/run/metrics.json) · [Testes históricos](examples/test-results.txt) · [Validação atual](examples/validation-2026-12-30.txt) · [Notebooks](examples/notebook-results.txt)
 
 ```bash
 python -m unittest discover -s tests -v
