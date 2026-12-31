@@ -15,8 +15,8 @@ jobs:
       TF_NUM_INTEROP_THREADS: "1"
       TF_NUM_INTRAOP_THREADS: "1"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
           cache: pip
@@ -25,7 +25,7 @@ jobs:
       - run: python -m dataops --output output
       - run: DATAOPS_OUTPUT=output python -m coverage run --source=dataops,app -m unittest discover -s tests -v
       - run: python -m coverage report -m --fail-under=100
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: evaluation
           path: output/metrics.json
